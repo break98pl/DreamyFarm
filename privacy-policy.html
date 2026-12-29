@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính Sách Quyền Riêng Tư — Nông Trại Mộng Mơ | Privacy Policy</title>
+  <meta name="description" content="Chính sách quyền riêng tư chính thức của game Nông Trại Mộng Mơ (vn.ht.dreamyfarm) trên Android và iOS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4ebd7;
+      --bg-accent: #e8f1d8;
+      --paper: #fffaf0;
+      --card: #ffffff;
+      --wood: #9e6233;
+      --wood-dark: #6d3e1a;
+      --ink: #3c2411;
+      --muted: #6f523a;
+      --green: #3f9c35;
+      --green-soft: #eaf6e4;
+      --orange: #e37b24;
+      --border: #e5d2b2;
+      --shadow: 0 10px 28px rgba(92, 56, 22, 0.10);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 10%, var(--bg-accent) 0%, transparent 45%),
+        radial-gradient(circle at 88% 18%, #f9e6c4 0%, transparent 40%),
+        var(--bg);
+      line-height: 1.72;
+      min-height: 100vh;
+      padding: 28px 16px 64px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .sheet {
+      background: var(--paper);
+      border: 3px solid var(--wood);
+      border-radius: 26px;
+      box-shadow: var(--shadow), inset 0 0 0 4px #f7e6c4;
+      overflow: hidden;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, #62b346 0%, #3d8f34 100%);
+      color: #fff;
+      padding: 32px 32px 28px;
+      position: relative;
+      border-bottom: 4px solid var(--wood-dark);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.2);
+      border: 2px solid rgba(255, 255, 255, 0.55);
+      display: grid;
+      place-items: center;
+      font-size: 28px;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      text-shadow: 0 2px 4px rgba(24, 66, 16, 0.35);
+    }
+
+    .brand-sub {
+      font-size: 0.92rem;
+      opacity: 0.92;
+      font-weight: 700;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(25, 68, 18, 0.35);
+      border: 1.5px solid rgba(255, 255, 255, 0.38);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #eef9ea;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 800;
+      padding: 7px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .lang-btn.active {
+      background: #fffaf0;
+      color: var(--wood-dark);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    main {
+      padding: 28px 32px 36px;
+    }
+
+    .intro-box {
+      background: var(--green-soft);
+      border: 1.5px solid #bfe0b2;
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 24px;
+      font-size: 1rem;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .hl-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .hl-card strong {
+      display: block;
+      color: var(--wood-dark);
+      margin-bottom: 4px;
+      font-size: 0.96rem;
+    }
+
+    .hl-card span {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .section-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    article.policy-item {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: 0 3px 10px rgba(124, 79, 36, 0.04);
+    }
+
+    .item-head {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin-bottom: 8px;
+    }
+
+    .item-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: linear-gradient(180deg, #f39a3e, var(--orange));
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.92rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .item-head h2 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--wood-dark);
+    }
+
+    article.policy-item p,
+    article.policy-item li {
+      color: var(--ink);
+      font-size: 0.96rem;
+    }
+
+    article.policy-item ul {
+      margin-top: 6px;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: #f5ead6;
+      color: var(--wood-dark);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    a {
+      color: #257a1e;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    a:hover {
+      color: #185813;
+    }
+
+    .delete-box {
+      margin-top: 22px;
+      background: #fff3e4;
+      border: 1.5px solid #ecc08d;
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+
+    .delete-box h2 {
+      color: #9c470b;
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+    }
+
+    .contact-box {
+      margin-top: 16px;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+
+    .contact-box h2 {
+      color: var(--wood-dark);
+      font-size: 1.06rem;
+      margin-bottom: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 16px 26px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      border-top: 1.5px dashed var(--border);
+      background: #fbf3e1;
+    }
+
+    [data-lang] {
+      display: none;
+    }
+
+    body.lang-vi [data-lang="vi"],
+    body.lang-en [data-lang="en"] {
+      display: block;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 14px 10px 42px;
+      }
+      header.hero {
+        padding: 22px 18px 20px;
+      }
+      main {
+        padding: 20px 16px 24px;
+      }
+      .brand-title {
+        font-size: 1.3rem;
+      }
+    }
+  </style>
+</head>
+<body class="lang-vi">
+  <div class="container">
+    <div class="sheet">
+      <header class="hero">
+        <div class="hero-top">
+          <div class="brand">
+            <div class="brand-icon" aria-hidden="true">🌾</div>
+            <div>
+              <div class="brand-title" id="hero-title">Nông Trại Mộng Mơ</div>
+              <div class="brand-sub" id="hero-sub">Chính Sách Quyền Riêng Tư (Privacy Policy)</div>
+            </div>
+          </div>
+          <div class="lang-switch" role="tablist" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+            <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+          </div>
+        </div>
+        <div class="meta-pills">
+          <span class="pill">App ID: <code>vn.ht.dreamyfarm</code></span>
+          <span class="pill">Platform: Android &amp; iOS</span>
+          <span class="pill" id="meta-updated">Cập nhật: 29/12/2026</span>
+        </div>
+      </header>
+
+      <!-- ===================== VIETNAMESE ===================== -->
+      <main data-lang="vi">
+        <div class="intro-box">
+          <strong>Nông Trại Mộng Mơ</strong> tôn trọng quyền riêng tư của người chơi. Ứng dụng <strong>không yêu cầu</strong> đăng ký email, số điện thoại hay mật khẩu, và không thu thập dữ liệu định danh cá nhân ngoài những thông tin tối thiểu cần thiết để vận hành các tính năng trong game.
+        </div>
+
+        <div class="highlights">
+          <div class="hl-card">
+            <strong>Không cần tài khoản</strong>
+            <span>Chơi ngay trên thiết bị mà không cần email, số điện thoại hay mật khẩu.</span>
+          </div>
+          <div class="hl-card">
+            <strong>Mã định danh ẩn danh</strong>
+            <span>Chỉ dùng <code>player_id</code> ngẫu nhiên, không gắn với danh tính thật.</span>
+          </div>
+          <div class="hl-card">
+            <strong>Tự chủ xóa dữ liệu</strong>
+            <span>Xóa toàn bộ dữ liệu trực tuyến chỉ bằng 1 chạm ngay trong Cài Đặt.</span>
+          </div>
+        </div>
+
+        <div class="section-list">
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">1</span><h2>Dữ liệu lưu trên thiết bị</h2></div>
+            <p>Toàn bộ tiến trình nông trại (tên hiển thị, cấp độ, ô đất, cây trồng, chuồng trại, ao cá, vườn cây, nhà bếp, thú cưng, trang phục, nội thất và cài đặt âm thanh/ngôn ngữ) được lưu cục bộ trực tiếp trên thiết bị của bạn.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">2</span><h2>Bảng Xếp Hạng &amp; Sao lưu Cloud (Supabase)</h2></div>
+            <ul>
+              <li>Mỗi thiết bị được cấp một mã định danh ngẫu nhiên (<code>player_id</code>), không liên kết với danh tính thật.</li>
+              <li>Khi có kết nối mạng, game đồng bộ <strong>tên hiển thị, cấp độ, EXP, Xu, Kim Cương và cấp Cuốc</strong> lên Bảng Xếp Hạng công khai để hiển thị thứ hạng.</li>
+              <li>Nếu bạn sử dụng <strong>Sao lưu Cloud</strong>, bản lưu nông trại được lưu trữ gắn với mã khôi phục 8 ký tự do bạn giữ để chuyển sang thiết bị khác. Sau lần sao lưu đầu tiên, game tự động sao lưu mỗi ngày một lần; bạn có thể tắt bất cứ lúc nào trong <strong>Cài Đặt → Tự sao lưu mỗi ngày</strong>.</li>
+            </ul>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">3</span><h2>Báo cáo nội dung không phù hợp</h2></div>
+            <p>Khi bạn báo cáo tên hiển thị vi phạm của người chơi khác, hệ thống chỉ lưu mã ngẫu nhiên của người báo cáo, mã đối tượng, tên bị báo cáo và lý do để phục vụ kiểm duyệt cộng đồng.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">4</span><h2>Thông báo cục bộ</h2></div>
+            <p>Thông báo nhắc thu hoạch cây, cho vật nuôi ăn hoặc lấy món ăn trong Nhà Bếp được lập lịch hoàn toàn trên thiết bị của bạn (không gửi dữ liệu lên máy chủ push) và có thể tắt bất cứ lúc nào trong <strong>Cài Đặt</strong>.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">5</span><h2>Sạp Hàng Online &amp; Ghé thăm</h2></div>
+            <p>Khi bạn đăng bán nông sản tại Sạp Hàng Online hoặc ghé thăm nông trại người chơi khác, máy chủ lưu mã ngẫu nhiên, <strong>tên hiển thị</strong>, vật phẩm, số lượng, giá bán và lời chúc theo mẫu có sẵn. Người chơi khác chỉ nhìn thấy tên hiển thị và món hàng bạn bày bán.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">6</span><h2>Khóa bảo vệ dữ liệu</h2></div>
+            <p>Game tự tạo một khóa bảo vệ ngẫu nhiên trên thiết bị để chỉ bạn mới có quyền chỉnh sửa dữ liệu của mình. Máy chủ chỉ lưu mã băm (hash) của khóa này. Bản sao lưu Cloud có chứa khóa khôi phục, vì vậy vui lòng <strong>không chia sẻ mã khôi phục 8 ký tự</strong> cho người khác.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">7</span><h2>Mua hàng trong ứng dụng (In-App Purchases)</h2></div>
+            <p>Các giao dịch mua gói Kim Cương, Gói Khởi Đầu hoặc Tắt Quảng Cáo được xử lý trực tiếp bởi <strong>Google Play</strong> hoặc <strong>Apple App Store</strong>. Ứng dụng chỉ nhận kết quả giao dịch thành công/thất bại và không bao giờ truy cập hay lưu thông tin thẻ thanh toán. Dịch vụ <strong>Unity Gaming Services (Unity IAP)</strong> có thể nhận thông tin kỹ thuật của thiết bị để vận hành cửa hàng.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">8</span><h2>Quảng cáo (Google AdMob)</h2></div>
+            <p>Ở phiên bản có quảng cáo (quảng cáo thưởng xem tự nguyện, xen kẽ hoặc banner), <strong>Google AdMob</strong> có thể sử dụng mã quảng cáo thiết bị (Advertising ID / IDFA), địa chỉ IP và thông tin kỹ thuật thiết bị để hiển thị và đo lường hiệu quả quảng cáo. Tại khu vực pháp luật yêu cầu (hoặc trên iOS qua App Tracking Transparency), ứng dụng luôn hỏi sự đồng ý trước khi tải quảng cáo; bạn có thể thay đổi lựa chọn bất kỳ lúc nào tại <strong>Cài Đặt → Quyền Riêng Tư → Lựa chọn quảng cáo</strong>.</p>
+            <p style="margin-top:6px;">Xem thêm chính sách của Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">9</span><h2>Bạn Bè Thật &amp; Hội Làng</h2></div>
+            <p>Chỉ khi bạn chủ động bấm <strong>Tham gia</strong>, máy chủ mới lưu tên hiển thị, cấp độ, lần ghé gần nhất, mã bạn bè, danh sách bạn, quà và lượt tưới gửi qua lại, hội bạn tham gia và điểm đóng góp. Bạn bè và thành viên hội chỉ thấy tên hiển thị, cấp độ và điểm đóng góp — không thấy <code>player_id</code> của bạn.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">10</span><h2>Mã quà tặng (Gift Codes)</h2></div>
+            <p>Khi nhập mã quà tặng, máy chủ chỉ lưu mã định danh ngẫu nhiên của bạn, mã quà đã nhận và số lần thử trong ngày nhằm chống nhập trùng.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">11</span><h2>Báo cáo lỗi kỹ thuật</h2></div>
+            <p>Khi game gặp sự cố, một báo cáo kỹ thuật ẩn danh (phiên bản game, hệ điều hành, thông tin dòng lỗi) có thể được gửi để khắc phục lỗi, hoàn toàn không kèm tên hay mã người chơi. Bạn có thể tắt trong <strong>Cài Đặt → Gửi báo cáo lỗi</strong>.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">12</span><h2>Ảnh chụp nông trại</h2></div>
+            <p>Ảnh chụp nông trại trong game chỉ được lưu vào bộ nhớ máy hoặc chia sẻ tới ứng dụng bạn tự chọn. Game không đọc bất kỳ ảnh nào khác trên thiết bị và không tải ảnh của bạn lên máy chủ.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">13</span><h2>Quyền riêng tư trẻ em &amp; Dịch vụ bên thứ ba</h2></div>
+            <p>Ứng dụng không cố ý thu thập thông tin cá nhân định danh từ trẻ em dưới 13 tuổi. Các dịch vụ hạ tầng bên thứ ba được sử dụng gồm:</p>
+            <ul>
+              <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase Privacy Policy</a> (Lưu trữ Bảng Xếp Hạng, Cloud Save, Sạp Hàng)</li>
+              <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a> (Engine &amp; Unity In-App Purchasing)</li>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> (Google Play &amp; Google AdMob)</li>
+            </ul>
+          </article>
+        </div>
+
+        <section class="delete-box" id="data-deletion-vi">
+          <h2>🗑️ Quyền &amp; Cách xóa toàn bộ dữ liệu trực tuyến</h2>
+          <p>Bạn có thể xóa vĩnh viễn toàn bộ dữ liệu trực tuyến của mình (Bảng Xếp Hạng, bản Sao lưu Cloud, Sạp Hàng Online, bạn bè, hội làng, mã quà, lượt ghé thăm và báo cáo đã gửi) bất cứ lúc nào ngay trong game tại:</p>
+          <p style="margin-top:8px;"><strong>Cài Đặt → Quyền Riêng Tư → Xóa dữ liệu trực tuyến</strong></p>
+          <p style="margin-top:8px;">Sau khi xóa, game sẽ ngừng đồng bộ dữ liệu lên Bảng Xếp Hạng cho đến khi bạn chọn <strong>Tham gia lại</strong>. Để xóa dữ liệu cục bộ trên máy, bạn có thể dùng tính năng <strong>Chơi lại từ đầu</strong> trong Cài Đặt hoặc gỡ cài đặt ứng dụng.</p>
+        </section>
+
+        <section class="contact-box">
+          <h2>📬 Liên hệ &amp; Thay đổi chính sách</h2>
+          <p>Chúng tôi có thể cập nhật Chính Sách Quyền Riêng Tư này khi bổ sung tính năng mới. Mọi thắc mắc hoặc yêu cầu hỗ trợ về dữ liệu, vui lòng liên hệ qua email: <a href="mailto:support@dreamyfarm.vn">support@dreamyfarm.vn</a>.</p>
+        </section>
+      </main>
+
+      <!-- ===================== ENGLISH ===================== -->
+      <main data-lang="en">
+        <div class="intro-box">
+          <strong>Nông Trại Mộng Mơ (Dreamy Farm)</strong> respects your privacy. The app <strong>does not require</strong> an email address, phone number, or password, and does not collect personally identifiable information beyond what is strictly needed to power gameplay features.
+        </div>
+
+        <div class="highlights">
+          <div class="hl-card">
+            <strong>No Account Required</strong>
+            <span>Play right away on your device without email, phone number, or password.</span>
+          </div>
+          <div class="hl-card">
+            <strong>Anonymous Player ID</strong>
+            <span>Uses only a random <code>player_id</code> never linked to your real identity.</span>
+          </div>
+          <div class="hl-card">
+            <strong>One-Tap Data Deletion</strong>
+            <span>Permanently delete all online data anytime from inside Settings.</span>
+          </div>
+        </div>
+
+        <div class="section-list">
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">1</span><h2>Local Device Storage</h2></div>
+            <p>Your farm progress (display name, level, plots, crops, barn animals, fish pond, orchard trees, kitchen, pets, outfits, house decor, and audio/language preferences) is stored locally on your device.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">2</span><h2>Online Leaderboard &amp; Cloud Backup (Supabase)</h2></div>
+            <ul>
+              <li>Each installation receives a random anonymous identifier (<code>player_id</code>) that is not tied to your real identity.</li>
+              <li>When online, your <strong>display name, level, EXP, coins, diamonds, and hoe tier</strong> sync to the public Leaderboard.</li>
+              <li>If you choose <strong>Cloud Backup</strong>, your farm save is stored with an 8-character recovery code so you can restore it on another device. After your first backup, the game automatically saves once per day; you can disable this anytime in <strong>Settings → Daily automatic backup</strong>.</li>
+            </ul>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">3</span><h2>Player Reporting</h2></div>
+            <p>When you report an inappropriate display name, our server stores only the anonymous reporter ID, reported ID, reported display name, and report reason for moderation.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">4</span><h2>Local Notifications</h2></div>
+            <p>Harvest, animal feeding, and kitchen cooking reminders are scheduled entirely on your device and can be turned off anytime in <strong>Settings</strong>.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">5</span><h2>Online Stall &amp; Visits</h2></div>
+            <p>When you list items on the Online Stall or visit another player's farm, the server stores your anonymous ID, <strong>display name</strong>, item, quantity, price, and preset greeting. Other players only see your display name and listed goods.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">6</span><h2>Protection Key</h2></div>
+            <p>The app generates a random secret key on your device so only you can modify your own online data. The server stores only a cryptographic hash of this key. Your Cloud Backup includes this key, so please <strong>do not share your 8-character recovery code</strong> with others.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">7</span><h2>In-App Purchases</h2></div>
+            <p>Purchases of Diamond packs, Starter Pack, or Remove Ads are processed directly by <strong>Google Play</strong> or the <strong>Apple App Store</strong>. The game only receives the purchase confirmation and never sees or stores your payment card details. <strong>Unity Gaming Services (Unity IAP)</strong> may receive technical device information to operate the store.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">8</span><h2>Advertising (Google AdMob)</h2></div>
+            <p>In ad-supported builds (optional rewarded ads, interstitials, or banners), <strong>Google AdMob</strong> may use the device advertising ID (AAID / IDFA), IP address, and technical diagnostics to serve and measure ads. Where required by law (and via iOS App Tracking Transparency), the app asks for your consent before loading ads; you can update your choice anytime under <strong>Settings → Privacy → Ad choices</strong>.</p>
+            <p style="margin-top:6px;">Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">9</span><h2>Real Friends &amp; Village Guild</h2></div>
+            <p>Only after you explicitly tap <strong>Join</strong> does the server store your display name, level, last visit time, friend code, friend list, gifts and waterings exchanged, guild membership, and contribution points. Friends and guild members see only your display name, level, and contribution points — never your <code>player_id</code>.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">10</span><h2>Gift Codes</h2></div>
+            <p>When redeeming a gift code, the server stores only your random ID, redeemed codes, and daily attempt count to prevent duplicate redemptions.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">11</span><h2>Technical Error Reports</h2></div>
+            <p>If the game encounters an unexpected error, an anonymous technical crash report (app version, OS version, error trace) may be sent to help fix bugs, without your display name or player ID. You can disable this anytime in <strong>Settings → Send error reports</strong>.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">12</span><h2>Farm Photos</h2></div>
+            <p>In-game farm snapshots are only saved to your device or shared to an app you select. The game never reads other photos on your device and never uploads photos to our servers.</p>
+          </article>
+
+          <article class="policy-item">
+            <div class="item-head"><span class="item-num">13</span><h2>Children's Privacy &amp; Third-Party Services</h2></div>
+            <p>We do not knowingly collect personally identifiable information from children under 13. Third-party infrastructure providers used by the app include:</p>
+            <ul>
+              <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase Privacy Policy</a> (Leaderboard, Cloud Backup, Online Stall)</li>
+              <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a> (Game Engine &amp; Unity In-App Purchasing)</li>
+              <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> (Google Play &amp; Google AdMob)</li>
+            </ul>
+          </article>
+        </div>
+
+        <section class="delete-box" id="data-deletion-en">
+          <h2>🗑️ Online Data Deletion</h2>
+          <p>You can permanently delete all of your online data (Leaderboard entry, Cloud Backup, Online Stall listings, friends, guild data, gift codes, visit logs, and submitted reports) anytime directly inside the app:</p>
+          <p style="margin-top:8px;"><strong>Settings → Privacy → Delete Online Data</strong></p>
+          <p style="margin-top:8px;">After deletion, nothing is sent to the Leaderboard until you choose <strong>Join again</strong>. To remove local save data on your device, use <strong>Reset Farm</strong> in Settings or uninstall the application.</p>
+        </section>
+
+        <section class="contact-box">
+          <h2>📬 Contact &amp; Policy Updates</h2>
+          <p>We may update this Privacy Policy from time to time as new features are added. For privacy questions or data deletion assistance, please contact us at: <a href="mailto:support@dreamyfarm.vn">support@dreamyfarm.vn</a>.</p>
+        </section>
+      </main>
+
+      <footer>
+        <span id="footer-copy">© 2026 Nông Trại Mộng Mơ (vn.ht.dreamyfarm). Bảo lưu mọi quyền.</span>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      document.body.className = isEn ? 'lang-en' : 'lang-vi';
+      document.documentElement.lang = isEn ? 'en' : 'vi';
+      document.getElementById('btn-vi').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+      document.getElementById('hero-title').textContent = isEn ? 'Nông Trại Mộng Mơ (Dreamy Farm)' : 'Nông Trại Mộng Mơ';
+      document.getElementById('hero-sub').textContent = isEn ? 'Privacy Policy' : 'Chính Sách Quyền Riêng Tư (Privacy Policy)';
+      document.getElementById('meta-updated').textContent = isEn ? 'Last updated: Dec 29, 2026' : 'Cập nhật: 29/12/2026';
+      document.getElementById('footer-copy').textContent = isEn
+        ? '© 2026 Nông Trại Mộng Mơ (vn.ht.dreamyfarm). All rights reserved.'
+        : '© 2026 Nông Trại Mộng Mơ (vn.ht.dreamyfarm). Bảo lưu mọi quyền.';
+    }
+
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'en' || q === 'vi') {
+        setLang(q);
+      } else if (navigator.language && !navigator.language.toLowerCase().startsWith('vi')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
